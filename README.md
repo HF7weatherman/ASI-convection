@@ -10,8 +10,8 @@ Get the following repositories to your local machine:
 4. [pycompo](https://github.com/HF7weatherman/pycompo.git)
 
 You could access them via two ways:
-1. Download the release *Primary data of Franke et al. (2026, JAS)*.
-2. Clone the repository and checkout the tag *publication_Franke_etal_2026_JAS*.
+1. Download the release *Primary data of Franke et al. (2026, JAS, revised)*.
+2. Clone the repository and checkout the tag *publication_Franke_etal_2026_JAS_revised*.
 
 ## Project-specific environment
 
